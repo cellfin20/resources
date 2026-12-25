@@ -1,13 +1,13 @@
 {
-  "imageUrl": "https://raw.githubusercontent.com/cellfin20/resources/main/mcash/notice/bangla_qr_smartphone.jpg",
+  "imageUrl": "https://raw.githubusercontent.com/cellfin20/resources/main/mcash/notice/security.jpg",
   "active": true,
   "dailyOnce": false,
-  "showFrequency": 0.2,
-  "headerTitleEn": "Offer on Bangla QR Payment",
-  "headerTitleBn": "বাংলা QR পেমেন্টে অফার",
+  "showFrequency": 0.6,
+  "headerTitleEn": null,
+  "headerTitleBn": null,
   "descriptionEn": null,
   "descriptionBn": null,
-  "buttonLink": "https://www.islamibankbd.com/public/assets/card/offers/sub/1787546243_Bangla%20QR%20campaign%20FAQ.pdf",
-  "buttonTitleEn": "Learn More",
-  "buttonTitleBn": "বিস্তারিত জানুন"
+  "buttonLink": null,
+  "buttonTitleEn": null,
+  "buttonTitleBn": null
 }
